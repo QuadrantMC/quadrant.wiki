@@ -1,4 +1,5 @@
-# Reference file
+# This page will have to be reworked by the time v8.0 will be released.
+## Reference file
 * To create a reference file you need to create a file that ends in ``.mcmodpackref``
 * Reference file is actually a json file that contains two rows
   - name
