@@ -1,1 +1,1 @@
-Welcome to the Minecraft Modpack Manager wiki!
+Welcome to the Quadrant wiki!
